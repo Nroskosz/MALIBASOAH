@@ -1,0 +1,112 @@
+NOTE DE CADRAGE prototype
+
+Cahier de cadrage – Projet Malibasoah / NOVARIA SIGNAL
+1. Définition du projet
+Le projet consiste à moderniser le site internet de la ville fictive de Malibasoah afin de proposer une interface plus moderne, ergonomique et évolutive.
+
+Cette refonte devra permettre d'améliorer l'accès aux informations municipales, de faciliter les échanges entre les citoyens et les services de la municipalité et d'intégrer le nouveau module NOVARIA SIGNAL.
+
+Le projet prévoit également la mise en place d'espaces dédiés aux différents services municipaux, avec une gestion des accès adaptée aux utilisateurs.
+2. Contexte
+La ville de Malibasoah souhaite faire évoluer son site internet afin de répondre davantage aux besoins des citoyens et des agents municipaux.
+
+Le site actuel nécessite une modernisation de son interface et de son fonctionnement pour faciliter la consultation des informations et améliorer la communication entre la municipalité et les habitants.
+
+Dans cette démarche, la ville souhaite intégrer NOVARIA SIGNAL, un nouveau module permettant de centraliser et de consulter les différentes demandes municipales.
+
+Cette évolution implique :
+- Une refonte graphique et ergonomique du site existant.
+- Une meilleure organisation des informations municipales.
+- Une centralisation des demandes adressées à la municipalité.
+- Une séparation des espaces selon les différents services municipaux.
+- Une gestion des droits d'accès pour les agents municipaux et les utilisateurs invités.
+Le projet s'inscrit donc dans une démarche de modernisation des outils numériques de la ville.
+
+3. Objectifs du projet
+L'objectif principal est de proposer une plateforme municipale centralisée, accessible et fonctionnelle.
+
+Les objectifs secondaires sont les suivants :
+
+Pour les citoyens :
+	- Faciliter l'orientation vers les organisations communautaires.
+	- Consulter les événements organisés par la ville ou en partenariat avec celle-ci.
+	- Accéder facilement aux actualités municipales.
+	- Découvrir l'équipe municipale et obtenir ses coordonnées.
+	- Accéder aux informations et services proposés par la municipalité.
+
+Pour les agents municipaux :
+	- Disposer d'espaces de travail distincts selon les services.
+	- Faciliter la consultation et le suivi des demandes municipales.
+	- Centraliser les informations relatives aux demandes dans NOVARIA SIGNAL.
+	- Disposer d'un accès sécurisé aux fonctionnalités administratives.
+
+Pour les utilisateurs invités :
+	- Permettre un accès à NOVARIA SIGNAL selon les autorisations définies.
+	- Faciliter la consultation des demandes municipales auxquelles ils sont autorisés à accéder.
+Livrables attendus
+	Les livrables du projet comprendront :
+
+		1. Site internet municipal modernisé
+		- Nouvelle interface graphique.
+		- Pages d'informations municipales.
+		- Présentation des événements, actualités et organisations communautaires.
+
+		2. Module NOVARIA SIGNAL
+		- Interface de consultation des demandes municipales.
+		- Système d'affichage permettant de lister les demandes.
+		- Gestion des accès municipalité et invités.
+
+		3. Espaces municipaux
+		- Espaces séparés par service.
+		- Accès différenciés selon les profils utilisateurs.
+
+		4. Documentation
+		- Cahier des charges fonctionnel et technique.
+		- Documentation relative à l'utilisation de la plateforme.
+
+		4. Périmètre du projet
+		Le périmètre définit les fonctionnalités qui seront développées dans le cadre du projet, ainsi que les éléments qui ne seront pas nécessairement pris en charge.
+				
+				
+4. Communication
+Afin d'assurer le bon déroulement du projet et de faciliter la coordination entre les différents membres de l'équipe, une réunion de suivi sera organisée chaque semaine.
+
+La communication se fera exclusivement en présentiel afin de favoriser les échanges directs, la résolution des problèmes et la prise de décisions collectives.
+
+Les réunions permettront notamment de :
+	- Faire le point sur l'avancement des développements Front-End, Back-End et SQL.
+	- Identifier les difficultés techniques rencontrées.
+	- Vérifier le respect du planning prévisionnel.
+	- Répartir les tâches et définir les objectifs de la semaine suivante.
+	- Valider les fonctionnalités développées avant leur intégration.
+	GitHub sera utilisé en complément pour centraliser le code source, gérer les versions et partager les modifications entre les développeurs.
+
+9. Risques du projet
+Plusieurs risques peuvent compromettre le bon déroulement du projet. Ils doivent être anticipés afin de limiter leur impact sur la livraison finale.
+
+					Risque identifié									Conséquences possibles																	Mesures préventives
+
+Délai de réalisation trop court								Fonctionnalités inachevées ou livraison retardée							Prioriser les fonctionnalités essentielles et suivre régulièrement le planning
+
+Difficultés d'adaptation à la nouvelle interface				Incompréhension des utilisateurs habitués à l'ancien site					Concevoir une interface intuitive et faciliter la prise en main
+
+Panne technique ou indisponibilité du serveur				Impossibilité d'accéder au site ou à NOVARIA SIGNAL						Effectuer des sauvegardes régulières et prévoir une procédure de restauration
+
+Problèmes d'intégration entre les différents modules		Dysfonctionnements entre le site, le serveur et la base de données		Réaliser des tests réguliers et définir clairement les interfaces entre les modules
+
+Perte ou corruption de données							Perte des demandes municipales ou des informations enregistrées		Mettre en place une stratégie de sauvegarde de la base de données
+
+Problème de gestion des droits d'accès						Accès non autorisé aux espaces municipaux								Tester les permissions et les différents profils utilisateurs
+
+
+
+
+
+
+
+
+
+
+
+
+
